@@ -1,0 +1,4 @@
+name: NoMoreAcNeeded
+version: '0.0.1'
+main: fr.mathilde.noMoreAcNeeded.NoMoreAcNeeded
+api-version: '1.21'
